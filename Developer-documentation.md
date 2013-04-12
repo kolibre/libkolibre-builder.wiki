@@ -39,7 +39,7 @@ libkolibre-clientcore is a core library for listing accessible media, i.e. digit
 
 ### Classes
 
-This library is built upon the libkolibre-naviengine library which allows us to focus on the logic for fetching and playing content and simultaneously maintain an easy traversable three of content and context menus. Most of the classes in the component either extend a MenuNode or a VirtualMenuNode defined in the naviengine namespace, but it also contain classes for storing user settings and handling commands within this component, (se figure below).  The purpose of each class is described in more detail below.
+This library is built upon the libkolibre-naviengine library which allows us to focus on the logic for fetching and playing content and simultaneously maintain an easy traversable three of content and context menus. Most of the classes in the component either extend a MenuNode or a VirtualMenuNode defined in the naviengine namespace, but it also contain classes for storing user settings and handling commands within this component, (see figure below).  The purpose of each class is described in more detail below.
 
 **ClientCore (public)**
 
