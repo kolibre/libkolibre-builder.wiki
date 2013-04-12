@@ -144,3 +144,8 @@ some typical user scenarios.
 ![Sequence diagram for push commands](https://github.com/kolibre/libkolibre-clientcore/raw/master/doc/push-command-flow-example.png)
 
 ![Sequence diagram for jump commands](https://github.com/kolibre/libkolibre-clientcore/raw/master/doc/jump-command-flow-example.png)
+
+
+### How to use libkolibre-clientcore
+
+TODO: A technical description of how to use the library, refer to sample client code.
