@@ -6,25 +6,62 @@ The Kolibre client libraries consist of 6 independent libraries and 1 library ut
 
 libkolibre-narrator is a library for playing audio prompts. It provides necessary interface methods to play numbers, dates, time, durations and strings stored in a message database. The package includes a set of utilities that can be used to generate the messages database.
 
+### Features
+
+* Narration of pre-recorded audio messages
+* Narration of numbers from 0-9999
+* Narration of date and time
+* Spelling of mixed strings
+* Voice manipulation
+
 ## libkolibre-player
 
 libkolibre-player is a library for using gstreamer for playback of audio content such as mp3, ogg or wav. It provides necessary interface methods to open a selected segment of content from a file source or http source and to adjust the tempo, pitch and volume of the playback.
+
+### Features
+
+* Pure lightweight streaming of online or offline content
+* Pause and resume
+* Voice manipulation
 
 ## libkolibre-xmlreader
 
 libkolibre-xmlreader is a library for fetching and parsing XML data. It is a SAX wrapper library for libxml2. The library can load XML/XHTML/HTML documents from disk or http. A caching function is built in to speed up re-parsing of previous XML documents. It also has an optional dependency on libtidy, which can be used as a fallback for cleaning up messy and malformed XML files. These features makes the usage of xmlreader simple, fast and reliable.
 
+### Features
+
+* Online and offline parsing of XML files
+* Caching of recently parsed files
+* Auto correction of malformed XML files
+
 ## libkolibre-amis
 
 libkolibre-amis is a branch of the amis2 code base. The library code base is refactored to suit the needs of NÖSS projects as a daisy navigator and parser. The library uses libkolibre-xmlreader for parsing XML files. It provides useful functionality as, caching remote resources and a tidy fallback for cleaning up messy HTML files.
+
+### Features
+
+* Daisy 2.02 and Daisy 3 support
+* Bookmark management
+* Continuation from last position
 
 ## libkolibre-daisyonline
 
 libkolibre-daisyonline is a library built for utilizing the daisy online protocol defined by the Daisy Consortium. The library uses defined data structures that are populated via methods defined in the daisy online protocol. This allows the programmer to focus on the goal of the communication, rather than how to create, send and receive the specific messages.
 
+### Features
+
+* Daisy Online compliant
+* 14 of 15 API operations supported (getKeyExchangeObject not implemented)
+* SOAP Fault support
+
 ## libkolibre-naviengine
 
-libkolibre-naviengine is small library providing a engine and basic nodes for building a simple traversable tree. The engine defines the interface methods and implements basic operations for traversing in the tree. The nodes can easily be extended to suite your needs. The library also defines interface methods for rendering the nodes visually or audibly.
+libkolibre-naviengine is small library providing a engine and basic nodes for building a simple traversable menu three. The engine defines the interface methods and implements basic operations for traversing in the tree. The nodes can easily be extended to suite your needs. The library also defines interface methods for rendering the nodes visually or audibly.
+
+### Features
+
+* Simple and easy to extend
+* Uniform navigation controls
 
 ## libkolibre-clientcore
 
