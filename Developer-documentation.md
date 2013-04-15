@@ -152,6 +152,14 @@ User actions (invoking of pushCommand, jumpToSecond or jumpToUri) enters via the
 
 ![Sequence diagram for push commands](https://github.com/kolibre/libkolibre-clientcore/raw/master/doc/push-command-flow-example.png)
 
+In this user scenario the DaisyOnlineNode is the active node and it has several children of DaisyOnlineBookNode type.
+
+When command NEXT is pushed to ClientCore it pushed directly to the CommandQueue2. At some time the dispatch method will be invoked causing an invoke of the handle method in the command handler for the command. This handler exists in ClientCore and re-map the NEXT command to the internal COMMAND_RIGHT command. This command is then passed as an argument to Navi's process method which will invoke the next method on the current node which in this case is the DaisyOnlineNode. This will cause a change in the naviengine the current child is changed (this is not visualized here in the sequence diagram).
+
+When command DOWN (a request to open the current child) is pushed to ClientCore we see the same flow of actions, except for an invoke of the select method instead of next. This causes a change in naviengine (not visualized here) and the current child becomes the current node which will result in further invoking of more open related methods.
+
+Finally when the last NEXT command is pushed to ClientCore it will result the invoke of next for DaisyOnlineBookNode which is now the current node which will invoke the next method for DaisyNavi.
+
 ![Sequence diagram for jump commands](https://github.com/kolibre/libkolibre-clientcore/raw/master/doc/jump-command-flow-example.png)
 
 
