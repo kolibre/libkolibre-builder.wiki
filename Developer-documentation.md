@@ -148,8 +148,7 @@ This class presents information about a Daisy publication to the user.
 
 The libkolibre-clientore library is multi-threaded library. The library itself only creates one thread when a ClientCore object is created, but more threads are created when the other libraries are initialized. libkolibre-narrator and libkolibre-player uses threads for its audio playback and libkolibre-amis also uses a thread for its parsing and navigation.
 
-User actions enters via the ClientCore thread and depending on the type of action it is either handled in the main thread or in other libraries threads. See the sequence diagrams below illustrating the flow for 
-some typical user scenarios.
+User actions (invoking of pushCommand, jumpToSecond or jumpToUri) enters via the ClientCore thread and depending on the type of action it is either handled in the main thread or in other libraries threads. See the sequence diagrams below illustrating the flow for some typical user scenarios.
 
 ![Sequence diagram for push commands](https://github.com/kolibre/libkolibre-clientcore/raw/master/doc/push-command-flow-example.png)
 
