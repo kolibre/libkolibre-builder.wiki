@@ -162,6 +162,9 @@ Finally when the last NEXT command is pushed to ClientCore it will result in the
 
 ![Sequence diagram for jump commands](https://github.com/kolibre/libkolibre-clientcore/raw/master/doc/jump-command-flow-example.png)
 
+The communication flow in this user scenario is very similar to the scenario above. The only difference here is that invoke of jumpToSecond or jumpToUri is translated to a jumpCommand. The jumpCommand is actually two different types of commands, one command contains an integer value and the other contains an string value. These two command has two handler, one for integers and the other for strings and they exist in different object. The integer handler exists in DaisyNavi and the string handler in Navi.
+
+You may also have noticed that the communication flow also differs for the jumpToUri invokes. In the first scenario DaisyOnlineBookNode is the current node which also is a VirtualMenuNode. Since it is virtual node, Navi is not aware of its children and must invoke the selectByUri command and let the node handle the select itself. In the second scenario DaisyOnlineNode is the current node which is a regular MenuNode. Navi is now aware of its children an can handle the select itself.
 
 ### How to use libkolibre-clientcore
 
