@@ -168,4 +168,63 @@ You may also have noticed that the communication flow also differs for the jumpT
 
 ### How to use libkolibre-clientcore
 
-TODO: A technical description of how to use the library, refer to sample client code.
+All the libkolibre libraries uses the log4cxx framework for logging but the none of them configures the log level or log format, thus the first you should do is setup the logging. Every library component has its own parent logger name <em>kolibre.<component></em>, thus the parent logger for libkolibre-narrator is named <em>kolibre.narrator</em>. The root logger is named <em>kolibre</em>.
+
+Step 1: Create a root logger outside main
+
+```c++
+#include <log4cxx/logger.h>
+#include <log4cxx/basicconfigurator.h>
+#include <log4cxx/propertyconfigurator.h>
+#include <log4cxx/helpers/exception.h>
+
+// create a root logger
+log4cxx::LoggerPtr logger(log4cxx::Logger::getLogger("kolibre"));
+```
+
+Step 2: Configure the logger either using the PropertyConfigurator or the Basic
+
+```c++
+// Setup logging
+char *logConf = NULL; // path to log configuration file
+try
+{
+    if (logConf != NULL)
+    {
+        // set up a user defined configuration
+        log4cxx::PropertyConfigurator::configure(logConf);
+    }
+    else
+    {
+        // set up a simple configuration that logs on the console
+        log4cxx::BasicConfigurator::configure();
+    }
+}
+catch (log4cxx::helpers::Exception&)
+{
+    printf("Configuration of logger failed\n");
+    return -1;
+}
+```
+
+Step 3: Set the language using the static setLanguage method. Language can not be changed during runtime.
+
+```c++
+ClientCore::setLanguage(language);
+```
+
+Step 4: Initialze the ClientCore object with a URL to a DaisyOnline service and user credentials
+
+```c++
+ClientCore *clientcore = new ClientCore("http://yourdomain.com/daisyonline/service.php,);
+clientcore->setUsername("username");
+clientcore->setPassword("password");
+```
+
+Step 5: Loop until the client is not running anymore
+
+```c++
+while (clientcore->isRunning()) usleep(100000);
+```
+
+Now all you need to do is implement the logic for pushing commands to ClientCore. Please refer to the sample client application for an example how it can by done with the use of boost signals. 
