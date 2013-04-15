@@ -71,8 +71,12 @@ libkolibre-clientcore is a core library for listing accessible media, i.e. digit
 
 * Daisy Online compatible client with support for the required operations.
 * Single DO service
-* 100% streaming
-* TODO: identify all features
+* Pure streaming client
+* Voice manipulation
+* Bookmark management and continuation form last position
+* Sleep timer and automatic shutdown
+* Uniform navigation
+* Page, Percent, Time or Uri jump-to during playback
 
 ### Classes
 
