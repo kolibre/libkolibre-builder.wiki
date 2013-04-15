@@ -88,11 +88,17 @@ This library is built upon the libkolibre-naviengine library which allows us to 
 
 This is the public interface of the component. Everything in this component is controlled via this class.
 
-The public interface contains a few getters and setters which are used to change the default configuration for the object as well as to view the current configuration. There are also getters and setters to control the sleep timer. When the object is configured properly the instance is mostly operated via the pushCommand() or the jumpToXXXXX() operation. These operators do not respond with direct feedback about the outcome of the operation. Instead the user must listen on signals defined in this interface. These signals (callbacks in other terms) inform the user what has changed or what happened in case of an error. Some of these signals are empty and some even contain data. Refer to the doxygen documentation for more information about the signals and their purpose. One does not have to listen on these signals at all, but when connecting this library to a GUI it is a must.
+The public interface contains a few getters and setters which are used to change the default configuration for the object as well as to view the current configuration. There are also getters and setters to control the sleep timer.
+
+When the object is configured properly the instance is mostly operated via the pushCommand, jumpToSecond or jumpToUri method. These operators do not respond with direct feedback about the outcome of the operation. Instead the user must listen on signals defined in this interface. These signals (callbacks in other terms) inform the user what has changed or what happened in case of an error. Some of these signals are empty and some even contain data. Refer to the doxygen documentation for more information about the signals and their purpose. One does not have to listen on these signals at all, but when connecting this library to a GUI it is a must.
+
+The commands which can be push via the pushCommand can be categorized into three groups. We have commands for traversing the menu three and opening context menus, voice manipulation and sleep timer control. Refer to the doxygen documentation for more information about these commands.
 
 **CommandQueue (private)**
 
-This is a thread safe command queue allowing the application the send different types of commands, with or without data, via a general command handler to one or more command handlers. It is a singleton class and visible to all private classes.
+This is a thread safe command queue allowing the application to send different types of commands, with or without data, via a general command handler to one or more command handlers. It is a singleton class and visible to all private classes.
+
+The command queue is a First-In-First-Out queue and when its dispatch method is invoked the first command in the queue is popped and the handle method of the command handler listening on the command is invoked. Zero or more handlers may be listening on a command. If several handlers are registered for a specific command the command handler invokes the handle method of the handler that was first registered for the command.
 
 **Navi (private)**
 
@@ -140,7 +146,7 @@ This class presents information about a Daisy publication to the user.
 
 ### Communication flow
 
-The libkolibre-clientore library is multi-threaded library. The library itself only creates one thread when a ClientCore object is created, but it uses several other threaded libraries which are also initialized during creation.
+The libkolibre-clientore library is multi-threaded library. The library itself only creates one thread when a ClientCore object is created, but more threads are created when the other libraries are initialized. libkolibre-narrator and libkolibre-player uses threads for its audio playback and libkolibre-amis also uses a thread for its parsing and navigation.
 
 User actions enters via the ClientCore thread and depending on the type of action it is either handled in the main thread or in other libraries threads. See the sequence diagrams below illustrating the flow for 
 some typical user scenarios.
