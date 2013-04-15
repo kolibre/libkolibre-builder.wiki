@@ -88,11 +88,11 @@ This library is built upon the libkolibre-naviengine library which allows us to 
 
 This is the public interface of the component. Everything in this component is controlled via this class.
 
-The public interface contains a few getters and setters which are used to change the default configuration for the object as well as to view the current configuration. There are also getters and setters to control the sleep timer. When the object is configured properly the instance is mostly operated via the pushCommand() or the jumpToXXXXX() operation. These operators do not respond with direct feedback about the outcome of the operation. Instead the user must listen on signals defined in this interface. These signals (callbacks in other terms) inform the user what has changed or what happened in case of an error. Some of these signals are empty and some even contain data. Refer to the doxygen documentation for a more information about the signals and their purpose. One does not have to listen on these signals at all, but when connecting this library to a GUI it is a must.
+The public interface contains a few getters and setters which are used to change the default configuration for the object as well as to view the current configuration. There are also getters and setters to control the sleep timer. When the object is configured properly the instance is mostly operated via the pushCommand() or the jumpToXXXXX() operation. These operators do not respond with direct feedback about the outcome of the operation. Instead the user must listen on signals defined in this interface. These signals (callbacks in other terms) inform the user what has changed or what happened in case of an error. Some of these signals are empty and some even contain data. Refer to the doxygen documentation for more information about the signals and their purpose. One does not have to listen on these signals at all, but when connecting this library to a GUI it is a must.
 
 **CommandQueue (private)**
 
-This is a thread safe command queue allowing the application the send different types of commands, with or without data, via a general command handler to one or more command handlers. It is a singleton class and visible to all private classes
+This is a thread safe command queue allowing the application the send different types of commands, with or without data, via a general command handler to one or more command handlers. It is a singleton class and visible to all private classes.
 
 **Navi (private)**
 
