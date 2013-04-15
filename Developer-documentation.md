@@ -158,7 +158,7 @@ When command NEXT is pushed to ClientCore it pushed directly to the CommandQueue
 
 When command DOWN (a request to open the current child) is pushed to ClientCore we see the same flow of actions, except for an invoke of the select method instead of next. This causes a change in naviengine (not visualized here) and the current child becomes the current node which will result in further invoking of more open related methods.
 
-Finally when the last NEXT command is pushed to ClientCore it will result the invoke of next for DaisyOnlineBookNode which is now the current node which will invoke the next method for DaisyNavi.
+Finally when the last NEXT command is pushed to ClientCore it will result in the invoke of next for DaisyOnlineBookNode which now is the current node which will invoke the next method for DaisyNavi.
 
 ![Sequence diagram for jump commands](https://github.com/kolibre/libkolibre-clientcore/raw/master/doc/jump-command-flow-example.png)
 
