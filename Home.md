@@ -5,3 +5,5 @@ Welcome to the Kolibre wiki pages! Anything missing? Send us an email at info@ko
 [How to report a bug](https://github.com/kolibre/libkolibre-builder/wiki/How-to-report-a-bug)
 
 [How to submit a patch](https://github.com/kolibre/libkolibre-builder/wiki/How-to-submit-a-patch)
+
+[How to suggest a feature](https://github.com/kolibre/libkolibre-builder/wiki/How-to-suggest-a-feature)
