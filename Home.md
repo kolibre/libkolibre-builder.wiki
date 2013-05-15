@@ -1,7 +1,5 @@
-## Developer documentation
-Here you will find the developer documentation:
+Welcome to the Kolibre wiki pages! Anything missing? Send us an email at info@kolibre.org
+
 [Kolibre client developer documentation](https://github.com/kolibre/libkolibre-builder/wiki/Developer-documentation)
 
-
-## Questions?
-If you have any questions, contact us at info@kolibre.org
+[How to report a bug](https://github.com/kolibre/libkolibre-builder/wiki/How-to-report-a-bug)
