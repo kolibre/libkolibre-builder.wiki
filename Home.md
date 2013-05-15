@@ -7,3 +7,5 @@ Welcome to the Kolibre wiki pages! Anything missing? Send us an email at info@ko
 [How to submit a patch](https://github.com/kolibre/libkolibre-builder/wiki/How-to-submit-a-patch)
 
 [How to suggest a feature](https://github.com/kolibre/libkolibre-builder/wiki/How-to-suggest-a-feature)
+
+More information about the Kolibre association and its activities is to be found at the [Kolibre homepage] (http://www.kolibre.org/en/home).
