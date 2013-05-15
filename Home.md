@@ -1,4 +1,6 @@
-Welcome to the Kolibre wiki pages! Anything missing? Send us an email at info@kolibre.org
+Welcome to the Kolibre wiki pages! 
+
+Any relevant information missing? Send us an email at info@kolibre.org
 
 [Kolibre client developer documentation](https://github.com/kolibre/libkolibre-builder/wiki/Developer-documentation)
 
