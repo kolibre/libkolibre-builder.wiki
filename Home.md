@@ -3,3 +3,5 @@ Welcome to the Kolibre wiki pages! Anything missing? Send us an email at info@ko
 [Kolibre client developer documentation](https://github.com/kolibre/libkolibre-builder/wiki/Developer-documentation)
 
 [How to report a bug](https://github.com/kolibre/libkolibre-builder/wiki/How-to-report-a-bug)
+
+[How to submit a patch](https://github.com/kolibre/libkolibre-builder/wiki/How-to-submit-a-patch)
