@@ -1,4 +1,3 @@
-## How to report a bug
 An issue is either a bug report, a question concerning the software or an enhancement proposal. Bugs and questions are welcomed at the issue tracking page. 
 
 To submit an issue, all you have to do is browse to the issue tracking page for the targeted issue and create a new issue, click on "New Issue". Note that this requires that you have a github account. 
