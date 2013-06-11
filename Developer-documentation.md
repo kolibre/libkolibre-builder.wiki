@@ -36,7 +36,7 @@ libkolibre-xmlreader is a library for fetching and parsing XML data. It is a SAX
 
 ## libkolibre-amis
 
-libkolibre-amis is a branch of the amis2 code base. The library code base is refactored to suit the needs of NÖSS projects as a daisy navigator and parser. The library uses libkolibre-xmlreader for parsing XML files. It provides useful functionality as, caching remote resources and a tidy fallback for cleaning up messy HTML files.
+libkolibre-amis is a branch of the amis2 code base. The library code base is refactored to suit the needs of the Kolibre client as a daisy navigator and parser. The library uses libkolibre-xmlreader for parsing XML files. It provides useful functionality as, caching remote resources and a tidy fallback for cleaning up messy HTML files.
 
 ### Features
 
