@@ -1,5 +1,7 @@
 Feature requests for the Kolibre project are warmly welcome and we are glad to review any ideas that you have. To suggest a feature, all you have to do is present your idea in an email to dev@kolibre.org (Kolibre development mailing list).
 
+First of all, check the [wish list](https://github.com/kolibre/libkolibre-builder/wiki/Kolibre-client-wish-list), has the feature already been suggested?
+
 When you suggest a feature, try to consider the following questions:
 
 - What kinds of users need this feature?
