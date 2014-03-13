@@ -1,5 +1,3 @@
-# Developer documentation for the Kolibre client libraries.
-
 The Kolibre client libraries consist of 6 independent libraries and 1 library utilizing the functions from the other libraries resulting in a client core library which can be used to build a client for playback of accessible media.
 
 ## libkolibre-narrator
