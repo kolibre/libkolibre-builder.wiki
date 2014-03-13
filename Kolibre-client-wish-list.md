@@ -1,6 +1,6 @@
 The Kolibre client has reached it's main goal: A user can navigate in and play back a Daisy talking book over the internet, with the help of a guiding voice. But there are many other features that can be built into the client to make it more useful.
 
-This is a wish list on features we'd like to implement on the client. Suggestions are of course very welcome, throw us a mail at info@kolibre.org.
+This is a wish list on features we'd like to implement on the client. Suggestions are of course very welcome, read about how to suggest a feature [here] (https://github.com/kolibre/libkolibre-builder/wiki/How-to-suggest-a-feature)
 
 * Support for narration of mp3 files
 * Support for playback of offline content (downloaded content, cd, usb, memory card etc)
