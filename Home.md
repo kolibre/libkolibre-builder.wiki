@@ -12,4 +12,6 @@ Any relevant information missing? Send us an email at info@kolibre.org
 
 [How to suggest a feature](https://github.com/kolibre/libkolibre-builder/wiki/How-to-suggest-a-feature)
 
+How to build, run and configure  the Kolibre Vadelma client for a Raspberry Pi is described [here](https://github.com/kolibre/setup-scripts/wiki) and a prebuilt image can be downloaded [here](https://github.com/kolibre/setup-scripts/releases). The client will automatically connect to our demo Daisy Online-service at kados.kolibre.org where sample content is available.
+
 More information about the Kolibre association and its activities is to be found at the [Kolibre homepage] (http://www.kolibre.org/en/home).
