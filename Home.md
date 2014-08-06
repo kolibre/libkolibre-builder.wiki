@@ -12,7 +12,7 @@ This wiki is intended to help developers who are interested in the Kolibre clien
 
 [How to suggest a feature](https://github.com/kolibre/libkolibre-builder/wiki/How-to-suggest-a-feature)
 
-How to build, run and configure  the Kolibre Vadelma client for a Raspberry Pi is described [here](https://github.com/kolibre/setup-scripts/wiki) and a prebuilt image can be downloaded [here](https://github.com/kolibre/setup-scripts/releases). The client will automatically connect to our demo Daisy Online-service at kados.kolibre.org where sample content is available.
+How to build, run and configure the player for a Raspberry Pi is described [here](https://github.com/kolibre/setup-scripts/wiki) and a prebuilt image can be downloaded [here](https://github.com/kolibre/setup-scripts/releases). The client will automatically connect to our demo Daisy Online-service at kados.kolibre.org where sample content is available.
 
 More information about the Kolibre association and its activities is to be found at the [Kolibre homepage] (http://www.kolibre.org/en/home).
 
