@@ -80,7 +80,7 @@ libkolibre-clientcore is a core library for listing accessible media, i.e. digit
 
 This library is built upon the libkolibre-naviengine library which allows us to focus on the logic for fetching and playing content and simultaneously maintain an easy traversable three of content and context menus. Most of the classes in the component either extend a MenuNode or a VirtualMenuNode defined in the naviengine namespace, but it also contain classes for storing user settings and handling commands within this component, (see figure below).  The purpose of each class is described in more detail below.
 
-![Inheritance diagram for classes in clientcore component](https://github.com/kolibre/libkolibre-clientcore/raw/master/doc/class-inheritance.png)
+![Inheritance diagram for classes in clientcore component](https://github.com/kolibre/libkolibre-builder/raw/master/doc/class-inheritance.png)
 
 **ClientCore (public)**
 
@@ -148,7 +148,7 @@ The libkolibre-clientore library is multi-threaded library. The library itself o
 
 User actions (invoking of pushCommand, jumpToSecond or jumpToUri) enters via the ClientCore thread and depending on the type of action it is either handled in the main thread or in other libraries threads. See the sequence diagrams below illustrating the flow for some typical user scenarios.
 
-![Sequence diagram for push commands](https://github.com/kolibre/libkolibre-clientcore/raw/master/doc/push-command-flow-example.png)
+![Sequence diagram for push commands](https://github.com/kolibre/libkolibre-builder/raw/master/doc/push-command-flow-example.png)
 
 In this user scenario the DaisyOnlineNode is the active node and it has several children of DaisyOnlineBookNode type.
 
@@ -158,7 +158,7 @@ When command DOWN (a request to open the current child) is pushed to ClientCore 
 
 Finally when the last NEXT command is pushed to ClientCore it will result in the invoke of next for DaisyOnlineBookNode which now is the current node which will invoke the next method for DaisyNavi.
 
-![Sequence diagram for jump commands](https://github.com/kolibre/libkolibre-clientcore/raw/master/doc/jump-command-flow-example.png)
+![Sequence diagram for jump commands](https://github.com/kolibre/libkolibre-builder/raw/master/doc/jump-command-flow-example.png)
 
 The communication flow in this user scenario is very similar to the scenario above. The only difference here is that invoke of jumpToSecond or jumpToUri is translated to a jumpCommand. The jumpCommand is actually two different types of commands, one command contains an integer value and the other contains an string value. These two command has two handler, one for integers and the other for strings and they exist in different object. The integer handler exists in DaisyNavi and the string handler in Navi.
 
