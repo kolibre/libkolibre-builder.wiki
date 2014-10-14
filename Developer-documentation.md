@@ -68,7 +68,9 @@ libkolibre-clientcore is a core library for listing accessible media, i.e. digit
 ### Features
 
 * Daisy Online compatible client with support for the required operations.
-* Single DO service
+* Multiple Daisy Online services
+* Offline playback
+* DBus monitoring for external storage devices (UDisks2)
 * Pure streaming client
 * Voice manipulation
 * Bookmark management and continuation form last position
@@ -102,17 +104,33 @@ The command queue is a First-In-First-Out queue and when its dispatch method is 
 
 This class is an implementation of the semi-abstract NaviEngine class in the naviengine namespace. This class is the core of this component and keeps track of all nodes added to the menu three and sends commands to the correct node.
 
+**MediaSourceManager (private)**
+
+This class a is utility to manage online and offline sources which have been added via the ClientCore API. It is a singleton class and visible to all private classes.
+
 **Settings (private)**
 
-This class a utility for storing user settings in a SQLite3 database so that the settings can be remembered between sessions. It is a singleton class and visible to all internal classes that need to store or read settings. 
+This class is a utility for storing user settings in a SQLite3 database so that the settings can be remembered between sessions. It is a singleton class and visible to all internal classes that need to store or read settings. 
 
 **DaisyNavi (private)**
 
 This class contains logic for opening and navigating in a Daisy 2.02 publication. It also manages bookmarks for the publications.
 
-**DaisyOnlieNode (private)**
+**RootNode (private)**
 
-This class contains logic for communicating with a Daisy Online service. When a session has been established new content on the service is automatically issued and finally a list of issued content is presented for the user. Each content item available from the service is added a DaisyOnlineBookNode child to this node.
+This class is the main menu node and has one or many children of type DaisyOnlineNode/FileSystemNode. Via this class, the user can navigate between different types of sources available to the user.
+
+**DaisyOnlineNode (private)**
+
+This class contains logic for communicating with a Daisy Online service. When a session has been established new content on the service is automatically issued and finally a list of issued content is presented for the user. Each content item available from the service is added as a DaisyOnlineBookNode child to this node.
+
+**FileSystemNode (private)**
+
+This class contains logic for browsing offline content stored on the file system. Each supported content found in the file system path is added as a DaisyBookNode child to this node.
+
+**DaisyBookNode (private)**
+
+This class contains logic for presenting offline books to the user. All other actions in this node is directed via the DaisyNavi class to allow playback to the offline book.
 
 **DaisyOnlineBookNode (private)**
 
@@ -125,6 +143,10 @@ This class let the user change playback speed via the context menu.
 **SleepTimerNode (private)**
 
 This class lets the user activate or deactivate the sleep timer via the context menu.
+
+**AutoPlayNode (private)**
+
+This class lets the user enable or disable automatic opening/playing of nodes via the context menu.
 
 **GotoPageNode (private)**
 
