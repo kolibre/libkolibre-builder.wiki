@@ -233,17 +233,18 @@ Step 3: Set the language using the static setLanguage method. Language can not b
 ClientCore::setLanguage(language);
 ```
 
-Step 4: Initialze the ClientCore object with a URL to a DaisyOnline service and user credentials
+Step 4: Initialze the ClientCore object and add at least one online or offline source.
 
 ```c++
-ClientCore *clientcore = new ClientCore("http://yourdomain.com/daisyonline/service.php,);
-clientcore->setUsername("username");
-clientcore->setPassword("password");
+ClientCore *clientcore = new ClientCore();
+clientcore->addDaisyOnlineService("name", "http://yourdomain.com/daisyonline/service.php", "username", "password");
+clientcore->addFileSystemPath("home", "/home/user/");
 ```
 
-Step 5: Loop until the client is not running anymore
+Step 5: Start threads and loop until the client is not running anymore
 
 ```c++
+clientcore->start();
 while (clientcore->isRunning()) usleep(100000);
 ```
 
