@@ -17,6 +17,7 @@ These features were implemented in [Vadelma 1.1] (https://github.com/kolibre/set
 * Support for text only digital talking books (requires TTS support)
 * Support for epub content (requires TTS support)
 
+### Other platforms
 A Kolibre client does not necessarily need to be run on custommade hardware, even if visually impaired often prefer players with a tactile interface. We'd also like to see the Kolibre features used on desktops, tablets and mobiles, which would require further development that hopefully could reuse some of Kolibres libraries:
 * Cross platform (Windows, Linux, Mac) GUI
 * Mobile app (iPhone, Android, WP)
