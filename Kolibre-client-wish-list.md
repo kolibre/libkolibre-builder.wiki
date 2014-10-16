@@ -7,7 +7,7 @@ Update October 16th 2014, these features were implemented in Vadelma 1.1:
 * Support for playback of offline content (downloaded content, cd, usb, memory card etc)
 * Support for multiple DaisyOnline services
 
-Wish list: 
+Current wish list: 
 * Support for downloading content from a DaisyOnline service (requires support for offline content)
 * Support for rendering user announcements from a DaisyOnline service
 * Support for storing and fetching bookmarks to/from a DaisyOnline serivce
