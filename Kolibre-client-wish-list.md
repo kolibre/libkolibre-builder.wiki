@@ -1,14 +1,13 @@
 The Kolibre client has reached it's main goal: A user can navigate in and play back a Daisy talking book over the internet, with the help of a guiding voice and a keypad. But there are many other features that can be built into the client to make it more useful.
 
-This is a wish list on features we'd like to implement on the client. Suggestions are of course very welcome, read about how to suggest a feature [here] (https://github.com/kolibre/libkolibre-builder/wiki/How-to-suggest-a-feature).
-
 ### Update October 16th 2014
 These features were implemented in [Vadelma 1.1] (https://github.com/kolibre/setup-scripts/releases/tag/vadelma-1.1):
 * Support for narration of mp3 files
 * Support for playback of offline content (downloaded content, cd, usb, memory card etc)
 * Support for multiple DaisyOnline services
 
-### Current wish list: 
+### Current wish list 
+This is a wish list on features we'd like to implement on the client. Suggestions are of course very welcome, read about how to suggest a feature [here] (https://github.com/kolibre/libkolibre-builder/wiki/How-to-suggest-a-feature).
 * Support for downloading content from a DaisyOnline service (requires support for offline content)
 * Support for rendering user announcements from a DaisyOnline service
 * Support for storing and fetching bookmarks to/from a DaisyOnline serivce
