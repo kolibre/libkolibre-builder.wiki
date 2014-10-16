@@ -3,7 +3,7 @@ The Kolibre client has reached it's main goal: A user can navigate in and play b
 This is a wish list on features we'd like to implement on the client. Suggestions are of course very welcome, read about how to suggest a feature [here] (https://github.com/kolibre/libkolibre-builder/wiki/How-to-suggest-a-feature).
 
 ### Update October 16th 2014
-These features were implemented in Vadelma 1.1:
+These features were implemented in [Vadelma 1.1] (https://github.com/kolibre/setup-scripts/releases/tag/vadelma-1.1):
 * Support for narration of mp3 files
 * Support for playback of offline content (downloaded content, cd, usb, memory card etc)
 * Support for multiple DaisyOnline services
