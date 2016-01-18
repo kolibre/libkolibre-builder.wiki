@@ -2,7 +2,7 @@ Welcome to the Kolibre wiki pages!
 
 This wiki is intended to help developers who are interested in the Kolibre client solution. Questions? Join our mailing list dev@kolibre.org
 
-How to build, run and configure the player for a Raspberry Pi is described [here](https://github.com/kolibre/setup-scripts/wiki) and a prebuilt image can be downloaded [here](https://github.com/kolibre/setup-scripts/releases). The client will automatically connect to our demo service Kolibre KADOS (supporting the DAISY Online Delivery Protocol) at http://kados.kolibre.org, where sample DAISY content is available.
+How to build, run and configure the player for a Raspberry Pi is described in the [setup-scripts wiki](https://github.com/kolibre/setup-scripts/wiki) and a prebuilt image can be downloaded from [setup-scripts releases](https://github.com/kolibre/setup-scripts/releases). The client will automatically connect to our demo service Kolibre KADOS (supporting the DAISY Online Delivery Protocol) at http://kados.kolibre.org, where sample DAISY content is available.
 
 [Kolibre client developer documentation](https://github.com/kolibre/libkolibre-builder/wiki/Developer-documentation)
 
