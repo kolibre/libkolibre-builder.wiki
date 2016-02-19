@@ -1,5 +1,10 @@
 The Kolibre client has reached it's main goal: A user can navigate in and play back a Daisy talking book over the internet, with the help of a guiding voice and a keypad. But there are many other features that can be built into the client to make it more useful.
 
+### Update February 19th 2016
+These features were implemented in [Vadelma 1.2] (https://github.com/kolibre/angstrom-manifest/releases):
+* RaspberryPi 2-support
+* Daisy3-support (beta)
+
 ### Update October 16th 2014
 These features were implemented in [Vadelma 1.1] (https://github.com/kolibre/setup-scripts/releases/tag/vadelma-1.1):
 * Support for narration of mp3 files
