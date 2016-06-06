@@ -1,4 +1,4 @@
-The Kolibre client has reached it's main goal: A user can navigate in and play back a Daisy talking book over the internet, with the help of a guiding voice and a keypad. But there are many other features that can be built into the client to make it more useful.
+The Kolibre client has reached it's main goal: A user can navigate in and play back a DAISY talking book over the internet, with the help of a guiding voice and a keypad. But there are many other features that can be built into the client to make it more useful.
 
 ### Update June 6th 2016
 These features were implemented in [Vadelma 1.3] (https://github.com/kolibre/angstrom-manifest/releases):
@@ -8,7 +8,7 @@ These features were implemented in [Vadelma 1.3] (https://github.com/kolibre/ang
 ### Update February 19th 2016
 These features were implemented in [Vadelma 1.2] (https://github.com/kolibre/angstrom-manifest/releases):
 * RaspberryPi 2-support
-* Daisy3-support (beta)
+* DAISY 3/NISO-support (beta)
 
 ### Update October 16th 2014
 These features were implemented in [Vadelma 1.1] (https://github.com/kolibre/setup-scripts/releases/tag/vadelma-1.1):
@@ -18,7 +18,7 @@ These features were implemented in [Vadelma 1.1] (https://github.com/kolibre/set
 
 ### Current wish list 
 This is a wish list on features we'd like to implement on the client (not in a prioritized order but some feature might depend on another). Suggestions are of course very welcome, read about how to suggest a feature [here] (https://github.com/kolibre/libkolibre-builder/wiki/How-to-suggest-a-feature).
-* Support for Daisy Online Delivery Protocol 2.0.2
+* Support for DAISY Online Delivery Protocol 2.0.2
 * Support for downloading content from a DaisyOnline service
 * Support for rendering user announcements from a DaisyOnline service
 * Support for storing and fetching bookmarks to/from a DaisyOnline serivce
