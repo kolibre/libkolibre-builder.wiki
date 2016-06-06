@@ -18,7 +18,7 @@ These features were implemented in [Vadelma 1.1] (https://github.com/kolibre/set
 
 ### Current wish list 
 This is a wish list on features we'd like to implement on the client (not in a prioritized order but some feature might depend on another). Suggestions are of course very welcome, read about how to suggest a feature [here] (https://github.com/kolibre/libkolibre-builder/wiki/How-to-suggest-a-feature).
-* Support for Daisy Online Delivery Protocol 2.0
+* Support for Daisy Online Delivery Protocol 2.0.2
 * Support for downloading content from a DaisyOnline service
 * Support for rendering user announcements from a DaisyOnline service
 * Support for storing and fetching bookmarks to/from a DaisyOnline serivce
