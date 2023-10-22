@@ -2,7 +2,7 @@ Welcome to the Kolibre wiki pages!
 
 This wiki is intended to help developers who are interested in the Kolibre client solution. Questions? Join our mailing list dev@kolibre.org
 
-How to build, run and configure the player for a Raspberry Pi is described at [https://github.com/kolibre/angstrom-manifest/wiki](https://github.com/kolibre/angstrom-manifest/wiki). 
+How to build, run and configure the player for a Raspberry Pi is described [here](https://github.com/kolibre/angstrom-manifest/wiki). 
 
 Prebuilt images can be downloaded for 
 [Raspberry Pi 2 or 3](https://github.com/kolibre/angstrom-manifest/releases) and 
