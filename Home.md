@@ -2,10 +2,7 @@ Welcome to the Kolibre wiki pages!
 
 This wiki is intended to help developers who are interested in the Kolibre client solution. Questions? Join our mailing list dev@kolibre.org
 
-How to build, run and configure the player for a Raspberry Pi is described [here](https://github.com/kolibre/angstrom-manifest/wiki). 
-
-Prebuilt images can be downloaded for 
-[Raspberry Pi 2 or 3](https://github.com/kolibre/angstrom-manifest/releases) and 
+How to build, run and configure the player for a Raspberry Pi is described [here](https://github.com/kolibre/angstrom-manifest/wiki). Prebuilt images can be downloaded for [Raspberry Pi 2 or 3](https://github.com/kolibre/angstrom-manifest/releases) and 
 [Raspberry Pi 1](https://github.com/kolibre/setup-scripts/releases). The client will automatically connect to our demo service [Kolibre KADOS](http://kados.kolibre.org) (supporting the DAISY Online Delivery Protocol version 1), where sample DAISY content is available.
 
 [Kolibre client developer documentation](https://github.com/kolibre/libkolibre-builder/wiki/Developer-documentation)
