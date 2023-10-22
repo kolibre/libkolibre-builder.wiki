@@ -1,4 +1,4 @@
-Welcome to the Kolibre wiki pages! 
+Welcome to the Kolibre client software libraries wiki pages! 
 
 This wiki is intended to help developers who are interested in the Kolibre client solution. Questions? Join our mailing list dev@kolibre.org
 
